@@ -18,8 +18,8 @@
     {
       "description": "Dependabot owns these ecosystems (one update bot per ecosystem)",
       "matchManagers": [
-        "maven",
-        "maven-wrapper"
+        "github-actions",
+        "maven"
       ],
       "enabled": false
     }
